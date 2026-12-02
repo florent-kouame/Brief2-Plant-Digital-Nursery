@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header {
+    background-color: #F1F9F2;   
+}
+.logo{
+    gap: 30px;
+}
+.nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    transform: translateY(-28px);
+    margin-right: 20px;
+    gap: 50px;
+}
+main {
+    border: 2px solid;
+    width: 100%;
+    height: calc(100vh - 80px);
+    margin: 0;
+    padding: 0;
+    background-image: url("image/lefont.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+    
+    
+    
+}
+
+.contenu {
+    background-color: rgba(255, 255, 255, 0.393);
+    padding: 70px;
+    border-radius: 20px;
+    margin-left: -2Opx;
+    width: 100%;
+    margin: 0 auto;
+    gap: 30px;
+    margin-top: 20px;
+    font-family: 'inter',sans-serif;
+    font-size: 18px;
+    box-shadow: 5px 5px 1px rgb(219, 8, 8);
+    
+
+}
+.titre {
+    color: white;
+    font-size: 50px;
+    padding: 20px;
+    font-weight: 100;
+}
+.contenu1,
+.contenu2 {
+    background-color: white;
+    padding: 70px 50px;
+    border-radius: 20px;
+    width: 55%;
+    margin: 0 auto;
+    gap: 30px;
+    height: 25vh;
+    box-shadow: 5px 5px 1px rgb(202, 90, 90);
+    
+}
+.contenuG {
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    padding: 5px 5px;
+   
+
+}
+.bnt{
+    margin-top: 20px;
+    transform: translateY(20px);
+    border-radius: 33px;
+    padding: 20px;
+    background-color: orangered;
+    color:white
+}
+.contenu1 h3{
+    text-align: center;
+    transform: translateY(-20px);
+}
+.contenu1 p {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+.contenu2 h3 {
+    text-align: center;
+    transform: translateY(-20px);
+}
+.contenu2 p {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+.pied {
+    background-color: #74A586;
+    height: 150px;
+    color:white;
+    
+}
+.cont{
+    gap: 10px;
+}
+.ress{
+    display: flex;
+    justify-content:end;
+}
+.plantD{
+    display:flex;
+    justify-content:center;
+}
