@@ -2,12 +2,20 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+
 }
 header {
-    background-color: #F1F9F2;   
+    background-color: #c6fccc; 
+    position:sticky;
+    top:0;
+    z-index:100;
+    height:100px;
+
 }
 .logo{
-    gap: 30px;
+    gap: 40px;
+    width: 70px;
+    object-fit: contain;
 }
 .nav {
     display: flex;
@@ -15,106 +23,236 @@ header {
     justify-content: flex-end;
     align-items: center;
     transform: translateY(-28px);
-    margin-right: 20px;
+    margin-right: 40px;
     gap: 50px;
+    
 }
-main {
-    border: 2px solid;
-    width: 100%;
-    height: calc(100vh - 80px);
-    margin: 0;
-    padding: 0;
-    background-image: url("image/lefont.jpg");
+.nav a{
+    text-decoration:none;
+    color:black;
+    position: relative;
+    transition: color 0.3 ease;
+    font-family: Arial;
+}
+
+
+.sec1 {
+    border-top: 4px solid rgb(34, 56, 23);
+    width: auto;
+    height: 550px;
+    background-size: auto;
+    background-image: url(image/lefont.jpg);
     background-size: cover;
     background-repeat: no-repeat;
     display: flex;
-    flex-direction: column;
-    gap: 20px;
-    
-    
-    
-    
+    align-items: center;
+    overflow:visible;
+    gap: 20px;  
 }
-
-.contenu {
-    background-color: rgba(255, 255, 255, 0.393);
-    padding: 70px;
+.banière1{
+    border: 4px solid rgb(197, 23, 23);
     border-radius: 20px;
-    margin-left: -2Opx;
-    width: 100%;
-    margin: 0 auto;
-    gap: 30px;
-    margin-top: 20px;
-    font-family: 'inter',sans-serif;
-    font-size: 18px;
-    box-shadow: 5px 5px 1px rgb(219, 8, 8);
-    
+    width: 90%;
+    height: 400px;
+    background-color: rgba(0,0,0,0,4);
+    gap:10px;
+    margin-left:80px;
+    margin-top: -60px;
 
+    
 }
-.titre {
-    color: white;
-    font-size: 50px;
-    padding: 20px;
-    font-weight: 100;
+.titre{
+    color:white;
+    margin: 25px;
+    font-weight: 850;
+    font-family:Arial,Poppins, sans-serif;
+    word-spacing:5px;
+    font-size:70px;
 }
-.contenu1,
-.contenu2 {
+.sousTitre {
+    color:white;
+    margin: 35px;
+    word-spacing:5px;
+    font-weight: 70;
+    font-family:Arial,Poppins, sans-serif;
+    font-size:20px;
+}
+
+.sec2{
     background-color: white;
-    padding: 70px 50px;
-    border-radius: 20px;
-    width: 55%;
-    margin: 0 auto;
-    gap: 30px;
-    height: 25vh;
-    box-shadow: 5px 5px 1px rgb(202, 90, 90);
-    
+    width: auto;
+    height: 450px;
+    display:flex;
+    flex-direction: column;
+    align-items:center;
 }
-.contenuG {
-    width: 100%;
-    display: flex;
-    gap: 20px;
-    padding: 5px 5px;
-   
 
+.sousBanière{
+    display:flex;
+    justify-content:space-between;
+    margin-top:60px;
+    height:170px;
+}
+
+
+.bntExpl{
+    color: white;
+    text-decoration:none;
+    height:50px;
+    margin-top:20px;
+    font-family: Arial;
+    
 }
 .bnt{
-    margin-top: 20px;
-    transform: translateY(20px);
-    border-radius: 33px;
-    padding: 20px;
-    background-color: orangered;
-    color:white
+    background-color: rgb(230, 101, 9);
+    height: 70px;
+    width: 200;
+    border-radius:20px;  
 }
-.contenu1 h3{
-    text-align: center;
-    transform: translateY(-20px);
+
+.proj{
+    border: 2px solid rgb(16, 83, 21);
+    background-color: white;
+    width: 30%;
+    height: 200px;
+    border-radius:20px;
+    margin:40px;
+    padding:30px;
+    font-size:20px;
 }
-.contenu1 p {
-    margin-bottom: 20px;
-    font-size: 18px;
+.proj:hover{
+    transform:scale(1.05);
 }
-.contenu2 h3 {
-    text-align: center;
-    transform: translateY(-20px);
+.int:hover{
+    transform:scale(1.05);
 }
-.contenu2 p {
-    margin-bottom: 20px;
-    font-size: 18px;
+.bnt:hover{
+    transform:scale(0.005);
+    transform:translateY(10px);
+    box-shadow: 0 10px 15px green;
 }
-.pied {
-    background-color: #74A586;
-    height: 150px;
-    color:white;
+
+.proj h3{
+    text-align:center;
+    margin-top: 5px;
+}
+.proj p{
+    word-spacing:5px;
+}
+.int p{
+    word-spacing:5px;
+}
+.int{
+    border: 2px solid rgb(16, 83, 21);
+    background-color: white;
+    width: 30%;
+    height: 200px;
+    border-radius:20px;
+    margin:40px;
+    padding:30px;
+    font-size:20px;
     
 }
-.cont{
-    gap: 10px;
+.int h3{
+    text-align:center;
+    margin-top: 10px;
+    margin-top: 5px;
 }
-.ress{
-    display: flex;
-    justify-content:end;
+
+.pied{
+    background-color: #74A586;
+    height:150px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    width:100%;
 }
-.plantD{
-    display:flex;
-    justify-content:center;
+.pied1{
+    grid-column:1;
+    grid-row:1;
+    position:relative;
+    left:20;
+    color:white;
+    font-family:Arial;
+    font-size:20px;
+    margin-top:20px;
+}
+.pied2 {
+    grid-column:2;
+    grid-row:1;
+    position:relative;
+    left:230;
+    color:white;
+    font-family:Arial;
+    font-size:20px;
+    margin-top:20px;
+}
+
+.pied3 {
+    grid-column:3;
+    grid-row:1;
+    position:relative;
+    left:350;
+    color:white;
+    font-family:Arial;
+    font-size:20px;
+    margin-top:20px;
+}
+.pied4 {
+    grid-column:2;
+    grid-row:2;
+    position:relative;
+    left:70;
+    color:white;
+    font-family:Arial;
+    font-size:20px;
+    margin-top:30px;
+}
+
+/*====================================*/
+.menuSec2{
+    height: 650px;
+}
+.menuSec2 p{
+    font-family:Arial;
+    font-size:30px;
+}
+.grilEtap{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 60px;
+    column-gap: 60px;
+
+}
+.etapes {
+    background: rgb(51, 168, 125);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    border: 4px solid #28b523;
+    text-align: center;
+    padding-bottom: 18px;
+    height: 250px;
+    box-shadow: 0 10px 20px 0 rgb(225, 51, 51);
+
+}
+.etapes img{
+    width:100%;
+    height:120PX;
+    object-fit: cover;
+    height: 200px;
+}
+.etapes a{
+    text-decoration:none;
+    display: inline-block;
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 8px;
+    box-shadow: 0 20px 40px 0 white;
+}
+.etapes:hover{
+    transform:translateY(-8px);
+    transition:transform(0.8s)
 }
