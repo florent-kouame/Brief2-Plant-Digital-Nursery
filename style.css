@@ -1,3 +1,4 @@
+
 *{
     margin: 0;
     padding: 0;
@@ -209,7 +210,7 @@ header {
     margin-top:30px;
 }
 
-/*====================================*/
+/*===============MENU=====================*/
 .menuSec2{
     height: 650px;
 }
@@ -255,4 +256,79 @@ header {
 .etapes:hover{
     transform:translateY(-8px);
     transition:transform(0.8s)
+}
+
+/*===============ETAPE1=====================*/
+
+.navR {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    transform: translateY(-28px);
+    margin-right: 40px;
+    gap: 50px;
+}
+.navR a{
+    text-decoration:none;
+    color:black;
+    position: relative;
+    transition: color 0.3 ease;
+    font-family: Arial;
+    background-color: rgb(199, 154, 20);
+    margin-top: -25px;
+    padding: 10px;
+    border-radius: 20px;
+    color: white;
+    font-family: Arial;
+}
+
+.etap1Sec1{
+    border-top: 4px solid rgb(34, 56, 23);
+    width: auto;
+    height: 1500px;
+    background-size: auto;
+    background-color: white;
+    background-size: cover;
+}
+.etap01{
+    background-color: green;
+    width: 100px;
+    height: 50px;
+    margin-left: 20px;
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 30px;
+    color:white;
+}
+
+.etap1Sec1 p{
+    font-size: 30px;
+    margin-left: 20px;
+}
+
+.explEtap1{
+    background-color: rgb(160, 160, 165);
+    border-radius:35px;
+    height: 150px;
+    margin-top: 20px;
+}
+.explEtap1 p{
+    margin-top: 20px;
+}
+.etap1Sec1 img{
+    width: 100%;
+    height: 550px;
+    border-radius: 25px;
+}
+.vidExpl{
+    margin-top: 60px;
+}
+.video1{
+    height: 450px;
+    width: 100%;
+    margin-top: 50px;
+    border-radius: 25px;
+    border-top: 4px solid rgb(11, 11, 10);
+
+
 }
