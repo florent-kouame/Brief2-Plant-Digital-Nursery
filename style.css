@@ -332,6 +332,12 @@ header {
 }
 
 
-/*===============ETAPE2=====================*/
+/*===============ETAPE6=====================*/
+.explEtap6{
+    background-color: rgb(160, 160, 165);
+    border-radius: 35px;
+    height: 200px;
+    margin-top: 20px;
+}
 
 
